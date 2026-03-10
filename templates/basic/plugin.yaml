@@ -1,0 +1,25 @@
+name: my-plugin
+version: 1.0.0
+description: Brief description of what this plugin does
+category: recon  # recon | vuln | exploit | utils
+engine: python
+
+params:
+  - name: target
+    label: Target
+    type: string
+    required: true
+    placeholder: "example.com"
+
+  - name: timeout
+    label: Timeout (seconds)
+    type: number
+    default: 30
+
+output:
+  type: table
+  columns:
+    - key: status
+      label: Status
+    - key: result
+      label: Result
